@@ -255,7 +255,7 @@
         </div>
 
         <!-- Acciones de Acceso y Accesibilidad en Barra Superior -->
-        <div class="d-flex align-items-center gap-2" id="nav-guest-actions">
+        <div class="d-flex align-items-center gap-2 flex-wrap justify-content-end" id="nav-guest-actions">
           <div class="btn-group btn-group-sm header-font-controls me-1" role="group" aria-label="Ajuste de tipografía">
             <button type="button" class="btn btn-outline-secondary btn-font-decrease font-size-control-btn" aria-label="Disminuir tamaño de fuente" title="Disminuir tamaño (A-)">A-</button>
             <button type="button" class="btn btn-outline-secondary btn-font-increase font-size-control-btn" aria-label="Aumentar tamaño de fuente" title="Aumentar tamaño (A+)">A+</button>
@@ -277,8 +277,8 @@
     <div class="container-xl hero-main-container position-relative" style="z-index: 5;">
       <div class="row align-items-center justify-content-between g-4">
         
-        <!-- Columna Izquierda: Título y Botones Terracotta -->
-        <div class="col-lg-6 col-xl-6 anim-cascade-left stagger-3">
+        <!-- Columna Izquierda: Título y Botones Terracotta (col-12 en móvil, col-lg-6 en escritorio) -->
+        <div class="col-12 col-lg-6 col-xl-6 anim-cascade-left stagger-3">
           <h1 class="hero-title-warm">
             Continúa<br>
             explorando<br>
@@ -287,7 +287,7 @@
 
           <div class="d-flex flex-wrap align-items-center gap-3">
             <!-- Botón 1: Empieza a Aprender con icono de mano apuntando -->
-            <button type="button" class="btn-terracotta" id="btn-hero-learn" onclick="document.getElementById(\'hero-user-input\')?.focus();">
+            <button type="button" class="btn-terracotta" id="btn-hero-learn" onclick="document.getElementById('hero-user-input')?.focus();">
               <span style="font-size: 1.25rem;">👉</span>
               <span>Empieza a Aprender</span>
             </button>
@@ -306,9 +306,9 @@
           </div>
         </div>
 
-        <!-- Columna Derecha: Tarjeta Ornamental de Inicio de Sesión -->
-        <div class="col-lg-6 col-xl-5 anim-cascade-right stagger-4 d-flex justify-content-lg-end justify-content-center">
-          <div class="login-card-ornate">
+        <!-- Columna Derecha: Tarjeta Ornamental de Inicio de Sesión (col-12 en móvil, col-lg-6 en escritorio) -->
+        <div class="col-12 col-lg-6 col-xl-5 anim-cascade-right stagger-4 d-flex justify-content-lg-end justify-content-center">
+          <div class="card card-custom login-card-ornate border-0">
             
             <!-- Silueta decorativa de Pagoda en el centro superior -->
             <svg class="pagoda-finial" viewBox="0 0 50 30" xmlns="http://www.w3.org/2000/svg">
@@ -451,8 +451,8 @@
         </div>
 
         <div class="row align-items-center g-4">
-          <!-- Columna Izquierda: Información de Experiencia Central -->
-          <div class="col-lg-5">
+          <!-- Columna Izquierda: Información de Experiencia Central (col-12 móvil, col-lg-5 escritorio) -->
+          <div class="col-12 col-lg-5">
             <span class="small fw-bold text-uppercase letter-spacing-1 d-block mb-2" style="color: #ffd8bf;">
               EXPERIENCIA INTERACTIVA CENTRAL
             </span>
@@ -490,8 +490,8 @@
             </a>
           </div>
 
-          <!-- Columna Derecha: Panel del Diagrama Cognitivo y Autómata de Estados -->
-          <div class="col-lg-7">
+          <!-- Columna Derecha: Panel del Diagrama Cognitivo (col-12 móvil, col-lg-7 escritorio) -->
+          <div class="col-12 col-lg-7">
             <div class="cognitive-diagram-panel">
               
               <!-- Diagrama SVG fiel con 8 Nódulos Cognitivos + Flowchart de Estados -->
@@ -619,6 +619,59 @@
                 </g>
               </svg>
 
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPONENTE BOOTSTRAP 5: ACCORDION DE METODOLOGÍA Y PREGUNTAS FRECUENTES -->
+      <section class="mb-5 anim-cascade stagger-6">
+        <div class="text-center max-w-700 mx-auto mb-4">
+          <span class="small fw-bold text-uppercase letter-spacing-1 d-block mb-1" style="color: #b05436;">METODOLOGÍA TRANSPARENTE</span>
+          <h2 class="h2 fw-bold text-dark mb-2">Preguntas Frecuentes sobre LinguaLearn</h2>
+          <p class="text-secondary small mb-0">Todo lo que necesitas saber para iniciar tu viaje de fluidez lingüística hoy mismo.</p>
+        </div>
+
+        <div class="accordion support-accordion" id="indexFaqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="idxFaqHeadOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#idxFaqCollapseOne" aria-expanded="true" aria-controls="idxFaqCollapseOne">
+                <i class="bi bi-patch-question-fill text-primary me-2 fs-5"></i>
+                <span class="fw-bold">¿Cómo determina LinguaLearn mi nivel de idioma al iniciar?</span>
+              </button>
+            </h3>
+            <div id="idxFaqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="idxFaqHeadOne" data-bs-parent="#indexFaqAccordion">
+              <div class="accordion-body text-secondary small">
+                Al registrarte o iniciar sesión, puedes realizar nuestro <strong>Test Diagnóstico Adaptativo</strong> calibrado bajo el Marco Común Europeo (MCER). El sistema evalúa tu vocabulario, comprensión auditiva y soltura para ubicarte exactamente en el nivel que necesitas (A1, A2, B1 o superior), sin repetir lo que ya dominas.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="idxFaqHeadTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#idxFaqCollapseTwo" aria-expanded="false" aria-controls="idxFaqCollapseTwo">
+                <i class="bi bi-shield-check text-success me-2 fs-5"></i>
+                <span class="fw-bold">¿El método funciona tanto en celular como en computadora?</span>
+              </button>
+            </h3>
+            <div id="idxFaqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="idxFaqHeadTwo" data-bs-parent="#indexFaqAccordion">
+              <div class="accordion-body text-secondary small">
+                Totalmente. LinguaLearn está construido con arquitectura <strong>Responsive Design</strong> en Bootstrap 5. Podrás practicar en smartphones, tablets o monitores de escritorio con sincronización automática de racha, puntos XP y audio en tiempo real.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="idxFaqHeadThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#idxFaqCollapseThree" aria-expanded="false" aria-controls="idxFaqCollapseThree">
+                <i class="bi bi-universal-access text-warning me-2 fs-5"></i>
+                <span class="fw-bold">¿Qué opciones de accesibilidad universal incluye la plataforma?</span>
+              </button>
+            </h3>
+            <div id="idxFaqCollapseThree" class="accordion-collapse collapse" aria-labelledby="idxFaqHeadThree" data-bs-parent="#indexFaqAccordion">
+              <div class="accordion-body text-secondary small">
+                Cumplimos con pautas <strong>WCAG 2.2 AAA</strong>: controles dinámicos de tamaño de fuente (A- / A+), modo oscuro y claro cálido para descanso ocular, síntesis de voz asistida y compatibilidad nativa con lectores de pantalla y navegación por teclado.
+              </div>
             </div>
           </div>
         </div>
