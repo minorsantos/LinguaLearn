@@ -2567,7 +2567,7 @@ body.reduce-motion .chart-bar-item {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 .hero-bg-layer {
@@ -7022,4 +7022,248 @@ body.dark-mode .dashboard-carousel .carousel-control-next-icon {
     padding-bottom: 2.75rem !important;
   }
 }
+
+/* ==========================================================================
+   CAROUSEL HERO DE IDIOMAS (BOOTSTRAP 5 - PÁGINA PRINCIPAL INDEX.HTML)
+   Visible a primera vista bajo el header principal
+   ========================================================================== */
+.hero-languages-carousel {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid #d4b886;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(138, 92, 45, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .hero-languages-carousel {
+  background: rgba(16, 25, 36, 0.78) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1.5px solid rgba(212, 175, 55, 0.42) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.65), 0 0 20px rgba(212, 175, 55, 0.12) !important;
+}
+
+.hero-languages-carousel .carousel-item {
+  padding: 0.85rem 3.8rem 1.6rem 3.8rem;
+  transition: transform 0.6s ease-in-out;
+}
+
+.hero-languages-carousel .carousel-lang-title {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  font-weight: 700;
+  font-size: 1.12rem;
+  color: #173824;
+  letter-spacing: -0.01em;
+}
+
+body.dark-mode .hero-languages-carousel .carousel-lang-title {
+  color: #ede1cb !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hero-languages-carousel .carousel-lang-desc {
+  color: #554432;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+body.dark-mode .hero-languages-carousel .carousel-lang-desc {
+  color: #cbd5e1 !important;
+}
+
+.hero-languages-carousel .badge-lang-flag {
+  font-size: 0.75rem;
+  padding: 0.32rem 0.65rem;
+  letter-spacing: 0.04em;
+  border-radius: 9999px;
+}
+
+.hero-languages-carousel .badge-lang-level {
+  font-size: 0.72rem;
+  padding: 0.28rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(141, 116, 75, 0.15);
+  color: #634d28;
+  border: 1px solid rgba(141, 116, 75, 0.35);
+  font-weight: 600;
+}
+
+body.dark-mode .hero-languages-carousel .badge-lang-level {
+  background: rgba(212, 175, 55, 0.15);
+  color: #fce7b0;
+  border-color: rgba(212, 175, 55, 0.35);
+}
+
+.hero-languages-carousel .badge-lang-tag {
+  font-size: 0.72rem;
+  padding: 0.28rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.06);
+  color: #554432;
+  font-weight: 500;
+}
+
+body.dark-mode .hero-languages-carousel .badge-lang-tag {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+}
+
+.hero-languages-carousel .btn-carousel-explore {
+  background: linear-gradient(180deg, #915034 0%, #6f3721 100%);
+  border: 1.5px solid #dcb985;
+  border-radius: 9999px;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.45rem 1.25rem;
+  box-shadow: 0 4px 12px rgba(111, 55, 33, 0.3);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero-languages-carousel .btn-carousel-explore:hover {
+  background: linear-gradient(180deg, #a65e3e 0%, #83432a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(111, 55, 33, 0.4);
+  color: #ffffff !important;
+}
+
+body.dark-mode .hero-languages-carousel .btn-carousel-explore {
+  background: linear-gradient(180deg, #a8623d 0%, #7d3f23 100%) !important;
+  border-color: #e2b76c !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5), 0 0 10px rgba(226, 183, 108, 0.25) !important;
+}
+
+body.dark-mode .hero-languages-carousel .btn-carousel-explore:hover {
+  background: linear-gradient(180deg, #be734b 0%, #914b2b 100%) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6), 0 0 14px rgba(226, 183, 108, 0.4) !important;
+}
+
+/* Indicadores de diapositiva */
+.hero-languages-carousel .carousel-indicators {
+  margin-bottom: 4px;
+  bottom: 2px;
+  z-index: 5;
+}
+
+.hero-languages-carousel .carousel-indicators [data-bs-target] {
+  width: 22px;
+  height: 4px;
+  border-radius: 9999px;
+  border: none;
+  background-color: rgba(141, 116, 75, 0.4);
+  margin: 0 4px;
+  transition: all 0.3s ease;
+  opacity: 0.6;
+}
+
+.hero-languages-carousel .carousel-indicators .active {
+  background-color: #915034;
+  width: 38px;
+  opacity: 1;
+}
+
+body.dark-mode .hero-languages-carousel .carousel-indicators [data-bs-target] {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+body.dark-mode .hero-languages-carousel .carousel-indicators .active {
+  background-color: #f59e0b;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
+}
+
+/* Controles Prev / Next Visibles */
+.hero-languages-carousel .carousel-control-prev,
+.hero-languages-carousel .carousel-control-next {
+  width: 36px;
+  height: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid #d4b886;
+  border-radius: 50%;
+  opacity: 0.95;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 10px rgba(138, 92, 45, 0.18);
+  z-index: 10;
+}
+
+.hero-languages-carousel .carousel-control-prev {
+  left: 10px;
+}
+
+.hero-languages-carousel .carousel-control-next {
+  right: 10px;
+}
+
+.hero-languages-carousel .carousel-control-prev:hover,
+.hero-languages-carousel .carousel-control-next:hover {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.08);
+  background: #ffffff;
+  border-color: #915034;
+  box-shadow: 0 5px 14px rgba(145, 80, 52, 0.25);
+}
+
+.hero-languages-carousel .carousel-control-prev-icon,
+.hero-languages-carousel .carousel-control-next-icon {
+  width: 14px;
+  height: 14px;
+  filter: invert(30%) sepia(50%) saturate(800%) hue-rotate(345deg);
+}
+
+body.dark-mode .hero-languages-carousel .carousel-control-prev,
+body.dark-mode .hero-languages-carousel .carousel-control-next {
+  background: rgba(20, 30, 44, 0.92);
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .hero-languages-carousel .carousel-control-prev:hover,
+body.dark-mode .hero-languages-carousel .carousel-control-next:hover {
+  background: rgba(28, 42, 60, 0.98);
+  border-color: #f59e0b;
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.4);
+}
+
+body.dark-mode .hero-languages-carousel .carousel-control-prev-icon,
+body.dark-mode .hero-languages-carousel .carousel-control-next-icon {
+  filter: invert(85%) sepia(40%) saturate(800%) hue-rotate(5deg);
+}
+
+/* Responsive Móvil */
+@media (max-width: 767.98px) {
+  .hero-languages-carousel .carousel-item {
+    padding: 0.85rem 2.6rem 1.65rem 2.6rem !important;
+  }
+  .hero-languages-carousel .carousel-lang-title {
+    font-size: 1rem;
+  }
+  .hero-languages-carousel .carousel-lang-desc {
+    font-size: 0.82rem;
+  }
+  .hero-languages-carousel .btn-carousel-explore {
+    font-size: 0.82rem;
+    padding: 0.35rem 1rem;
+  }
+  .hero-languages-carousel .carousel-control-prev {
+    left: 4px;
+    width: 30px;
+    height: 30px;
+  }
+  .hero-languages-carousel .carousel-control-next {
+    right: 4px;
+    width: 30px;
+    height: 30px;
+  }
+}
+
 

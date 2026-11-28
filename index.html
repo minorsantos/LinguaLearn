@@ -36,7 +36,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      overflow: hidden;
+      overflow-x: hidden;
     }
 
     .hero-bg-layer {
@@ -270,6 +270,100 @@
             <i class="bi bi-shield-lock-fill text-warning"></i> <span>Portal de Administradores</span>
           </button>
         </div>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         BANNER CAROUSEL DE IDIOMAS (BOOTSTRAP 5 - VISIBLE A PRIMERA VISTA)
+         Visible inmediatamente bajo la barra de navegación sin hacer scroll
+         ========================================================================= -->
+    <div class="container-xl position-relative anim-cascade-down stagger-3 px-3 px-md-4 my-2 my-lg-3" style="z-index: 5;">
+      <div id="carouselHeroLanguages" class="carousel slide hero-languages-carousel shadow-sm" data-bs-ride="carousel" data-bs-interval="5000">
+        
+        <!-- Indicadores Inferiores -->
+        <div class="carousel-indicators mb-1">
+          <button type="button" data-bs-target="#carouselHeroLanguages" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1: Inglés"></button>
+          <button type="button" data-bs-target="#carouselHeroLanguages" data-bs-slide-to="1" aria-label="Diapositiva 2: Francés"></button>
+          <button type="button" data-bs-target="#carouselHeroLanguages" data-bs-slide-to="2" aria-label="Diapositiva 3: Portugués"></button>
+        </div>
+
+        <!-- Diapositivas (Slides) de Idiomas -->
+        <div class="carousel-inner">
+          
+          <!-- Slide 1: Inglés (niveles A1 a C1, enfoque práctico y botón "Explorar Inglés") -->
+          <div class="carousel-item active">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+              <div class="text-center text-md-start">
+                <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-1 flex-wrap">
+                  <span class="badge badge-lang-flag bg-warning text-dark fw-bold">🇬🇧 INGLÉS</span>
+                  <span class="badge badge-lang-level">Niveles A1 a C1</span>
+                  <span class="badge badge-lang-tag d-none d-sm-inline-block">Enfoque Práctico</span>
+                </div>
+                <h3 class="carousel-lang-title mb-1">Domina el Inglés con Enfoque Práctico</h3>
+                <p class="carousel-lang-desc mb-0">Aprende con situaciones reales de trabajo, viajes y negocios desde nivel principiante hasta avanzado (A1 a C1).</p>
+              </div>
+              <div class="flex-shrink-0">
+                <a href="#seccion-interactiva" class="btn btn-carousel-explore" onclick="if(typeof selectScenario==='function'){selectScenario('entrevista','Welcome to our London headquarters. Could you tell us about your background?');}">
+                  <span>Explorar Inglés</span>
+                  <i class="bi bi-arrow-right-short fs-5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Francés (pronunciación guiada y gramática esencial, botón "Explorar Francés") -->
+          <div class="carousel-item">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+              <div class="text-center text-md-start">
+                <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-1 flex-wrap">
+                  <span class="badge badge-lang-flag bg-info text-dark fw-bold">🇫🇷 FRANCÉS</span>
+                  <span class="badge badge-lang-level">Pronunciación Guiada</span>
+                  <span class="badge badge-lang-tag d-none d-sm-inline-block">Gramática Esencial</span>
+                </div>
+                <h3 class="carousel-lang-title mb-1">Pronunciación Guiada y Gramática Esencial</h3>
+                <p class="carousel-lang-desc mb-0">Perfecciona tu fonética con acompañamiento paso a paso y asimila la gramática esencial de manera fluida e intuitiva.</p>
+              </div>
+              <div class="flex-shrink-0">
+                <a href="#seccion-interactiva" class="btn btn-carousel-explore" onclick="if(typeof selectScenario==='function'){selectScenario('cafe','Bonjour! Un café au lait et un croissant, s\'il vous plaît.');}">
+                  <span>Explorar Francés</span>
+                  <i class="bi bi-arrow-right-short fs-5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Portugués (conversación real y fluidez rápida, botón "Explorar Portugués") -->
+          <div class="carousel-item">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+              <div class="text-center text-md-start">
+                <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-1 flex-wrap">
+                  <span class="badge badge-lang-flag bg-success text-white fw-bold">🇧🇷 PORTUGUÉS</span>
+                  <span class="badge badge-lang-level">Conversación Real</span>
+                  <span class="badge badge-lang-tag d-none d-sm-inline-block">Fluidez Rápida</span>
+                </div>
+                <h3 class="carousel-lang-title mb-1">Conversación Real y Fluidez Rápida</h3>
+                <p class="carousel-lang-desc mb-0">Comunícate desde el primer momento con diálogos prácticos, expresiones cotidianas y una curva de aprendizaje acelerada.</p>
+              </div>
+              <div class="flex-shrink-0">
+                <a href="#seccion-interactiva" class="btn btn-carousel-explore" onclick="document.getElementById('hero-user-input')?.focus();">
+                  <span>Explorar Portugués</span>
+                  <i class="bi bi-arrow-right-short fs-5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controles Visibles Anterior / Siguiente -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselHeroLanguages" data-bs-slide="prev" aria-label="Diapositiva anterior">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselHeroLanguages" data-bs-slide="next" aria-label="Diapositiva siguiente">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
       </div>
     </div>
 
